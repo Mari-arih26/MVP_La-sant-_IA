@@ -1,0 +1,11 @@
+{
+  "name": "La Santé — Organigramas & Descripciones de Cargo",
+  "description": "Plataforma de Organigramas Interactivos, Aprobaciones Digitales y Descripciones de Cargo para Laboratorios La Santé S.A.",
+  "requestFramePermissions": [],
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
